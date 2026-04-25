@@ -1,13 +1,20 @@
-# members.csv — Library Management System source data
-# Format: memberId,name,email,borrowedBookIds(semicolon-separated),hasOverdue
-M001,Bikash Sapkota,bikash.sapkota@koi.edu.au,B004,false
-M002,Aayush Bastola,aayush.bastola@koi.edu.au,B007,false
-M003,Arbin Hossain Safin,arbin.safin@koi.edu.au,,false
-M004,Pradip Paudel,pradip.paudel@koi.edu.au,,false
-M005,Alice Johnson,alice.johnson@koi.edu.au,,false
-M006,Bob Williams,bob.williams@koi.edu.au,,false
-M007,Carol Smith,carol.smith@koi.edu.au,,false
-M008,David Brown,david.brown@koi.edu.au,,false
-M009,Emma Davis,emma.davis@koi.edu.au,,false
-M010,Frank Miller,frank.miller@koi.edu.au,,false
-M011,Grace Wilson,grace.wilson@koi.edu.au,,false
+M001,Bikash Sapkota,bikash.sapkota@student.koi.edu.au,,false,3,false
+M002,Aayush Bastola,aayush.bastola@student.koi.edu.au,,false,3,false
+M003,Arbin Hossain Safin,arbin.safin@student.koi.edu.au,,false,3,false
+M004,Pradip Paudel,pradip.paudel@student.koi.edu.au,,false,3,false
+M005,Manish Karki,manish.karki@library.org,,false,3,false
+M006,Sunil Twanabasu,sunil.twanabasu@library.org,,false,3,false
+M007,Manisha Bastola,manisha.bastola@library.org,,false,3,false
+M008,Sakar Phuyal,sakar.phuyal@library.org,,false,3,false
+M009,Sajal Chaudhary,sajal.chaudhary@library.org,,false,3,false
+M010,Rohan Bhattarai,rohan.bhattarai@library.org,,false,3,false
+M011,Nitesh Adhikari,nitesh.adhikari@library.org,,false,3,false
+M012,Priya Sharma,priya.sharma@library.org,,false,3,false
+M013,Rahul Verma,rahul.verma@library.org,,false,3,false
+M014,Anjali Singh,anjali.singh@library.org,,false,3,false
+M015,Arjun Mehta,arjun.mehta@library.org,,false,3,false
+M016,James Thompson,james.thompson@library.org,,false,3,false
+M017,Emily Clarke,emily.clarke@library.org,,false,3,false
+M018,Liam Henderson,liam.henderson@library.org,,false,3,false
+M019,Sophie Williams,sophie.williams@library.org,,false,3,false
+M020,Oliver Bennett,oliver.bennett@library.org,,false,3,false
