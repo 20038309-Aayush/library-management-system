@@ -1,0 +1,13 @@
+# members.csv — Library Management System source data
+# Format: memberId,name,email,borrowedBookIds(semicolon-separated),hasOverdue
+M001,Bikash Sapkota,bikash.sapkota@koi.edu.au,B004,false
+M002,Aayush Bastola,aayush.bastola@koi.edu.au,B007,false
+M003,Arbin Hossain Safin,arbin.safin@koi.edu.au,,false
+M004,Pradip Paudel,pradip.paudel@koi.edu.au,,false
+M005,Alice Johnson,alice.johnson@koi.edu.au,,false
+M006,Bob Williams,bob.williams@koi.edu.au,,false
+M007,Carol Smith,carol.smith@koi.edu.au,,false
+M008,David Brown,david.brown@koi.edu.au,,false
+M009,Emma Davis,emma.davis@koi.edu.au,,false
+M010,Frank Miller,frank.miller@koi.edu.au,,false
+M011,Grace Wilson,grace.wilson@koi.edu.au,,false

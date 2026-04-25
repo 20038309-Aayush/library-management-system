@@ -1,0 +1,14 @@
+# books.csv — Library Management System source data
+# Format: bookId,title,author,isAvailable
+B001,Clean Code,Robert C. Martin,true
+B002,The Pragmatic Programmer,Andrew Hunt,true
+B003,Introduction to Algorithms,Thomas H. Cormen,true
+B004,Design Patterns,Erich Gamma,false
+B005,Java: The Complete Reference,Herbert Schildt,true
+B006,Head First Java,Kathy Sierra,true
+B007,Data Structures and Algorithms,Michael T. Goodrich,false
+B008,Computer Networks,Andrew S. Tanenbaum,true
+B009,Operating System Concepts,Abraham Silberschatz,true
+B010,Artificial Intelligence: A Modern Approach,Stuart Russell,true
+B011,The Mythical Man-Month,Frederick P. Brooks,true
+B012,You Don't Know JS,Kyle Simpson,true
